@@ -1,0 +1,18 @@
+Package: zctamap
+Title: Plot Maps of ZIP Code Tabulation Areas
+Version: 0.1.0
+Authors@R: person("First", "Last", role = c("aut", "cre"), email = "your@email.com")
+Description: Provides a simple interface for plotting maps of ZIP Code Tabulation
+    Areas (ZCTAs) for one or more states. Supports highlighting multiple named groups
+    of ZCTAs with distinct colors, useful for visualizing hospital catchment areas,
+    service regions, or other geographic groupings.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.1
+Imports:
+    dplyr,
+    ggplot2,
+    rlang,
+    sf,
+    tigris

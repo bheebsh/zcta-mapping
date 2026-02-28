@@ -1,0 +1,22 @@
+# R package build artifacts
+*.Rproj.user/
+*.Rhistory
+*.RData
+*.Ruserdata
+.Rproj.user
+
+# devtools / roxygen2 generated files
+/doc/
+/Meta/
+man/*.Rd
+
+# Package build output
+*.tar.gz
+*.zip
+
+# tigris cache (downloaded shapefiles — large, reproducible)
+~/.cache/R/tigris/
+
+# OS
+.DS_Store
+Thumbs.db
